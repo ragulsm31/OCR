@@ -1,4 +1,4 @@
-# 🤖 OCR Language Translator 
+# 🤖 Optical character recognition 
 
 > *“I see text. I understand language. I translate like a human.”*
 
